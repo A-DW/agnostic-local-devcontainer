@@ -78,4 +78,4 @@ No language runtimes, package managers, or project-specific tools need to be ins
 
 ## License
 
-[GPL-3.0](LICENSE)
+[Apache-2.0](LICENSE)
